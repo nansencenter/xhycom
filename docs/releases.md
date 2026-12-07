@@ -15,6 +15,7 @@
 ### 📚 Documentation
 
 * Add conda and PyPI badges to README ([#20](https://github.com/nansencenter/xhycom/pull/20))
+* Add Zarr documentation ([#28](https://github.com/nansencenter/xhycom/pull/28))
 
 ### 🔧 Internal
 
